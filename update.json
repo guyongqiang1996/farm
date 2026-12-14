@@ -1,9 +1,9 @@
 {
-  "versionCode": 3010,
-  "versionName": "2.1.9",
-  "url": "https:\/\/github.com\/guyongqiang1996\/farm\/releases\/download\/2.1.9\/farm-2.1.9.apk",
-  "sha256": "26615c0c89d91e8824e3fac0bb1ff168910156904026c2cd59422b4d98abaa67",
-  "size": 54018528,
+  "versionCode": 3012,
+  "versionName": "2.1.11",
+  "url": "https:\/\/github.com\/guyongqiang1996\/farm\/releases\/download\/2.1.11\/farm-2.1.11.apk",
+  "sha256": "20b5ed44f80267c373b1cd87442f6a11699417781c92d4093da72c1a3668f42f",
+  "size": 54043104,
   "note": "覆盖安装：直接安装即可，不用卸载",
   "force": false
 }
